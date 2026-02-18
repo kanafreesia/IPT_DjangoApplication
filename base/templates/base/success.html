@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Record Added</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            width: 420px;
+            text-align: center;
+        }
+
+        .checkmark {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            color: #3b5035;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 25px;
+            font-size: 15px;
+        }
+
+        p span {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 15px;
+            margin: 5px;
+            transition: opacity 0.3s;
+        }
+
+        .btn:hover { opacity: 0.85; }
+
+        .btn-blue {
+            background-color: #3b5035;
+            color: white;
+        }
+
+        .btn-gray {
+            background-color: #3b5035;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="checkmark"></div>
+        <h1>Record Added to the Database </h1>
+        <p>Your text <span>"{{ content }}"</span> has been saved successfully.</p>
+        <a class="btn btn-blue" href="/show"> View All Records</a>
+        <a class="btn btn-gray" href="/add"> Add Another</a>
+    </div>
+</body>
+</html>
